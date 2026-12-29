@@ -1,34 +1,40 @@
-# Alexander Mittet, in seven numbers
+# Hi, I'm Alexander
 
-I can use the new AI tools, but I learned to program the old way. So here is my work as numbers I can explain, including the bad one.
-
-### `0.6 to 0.7`
-How well doctors agree (Cohen's kappa) when they grade ulcerative colitis from endoscopy images. If the experts disagree, the labels are noisy. That problem became my [bachelor's thesis](https://github.com/alexandermittet/bachelors-thesis).
-
-### `370,000`
-Endoscopy frames without a single label. I pre-trained Vision Transformers on them as Masked Autoencoders, so that the scarce labelled images only had to do the last part of the job.
-
-### `+12`
-F1 points gained on average over the supervised baseline of 54. The best run gained 16. Fine-tuned large ImageNet models still did better, and the README says so.
-
-### `15%`
-Share of socioeconomic labels I corrupted on purpose in my MSc thesis on fairness in depression detection. AUROC did not notice. Only calibration and representation metrics did, and only when gender and socioeconomic status were read together. The lesson: a good overall score can hide who the model fails.
-
-### `11 fps`
-Speed of our first traffic counter, with flickering IDs. We threw the tracker out, moved to YOLOv8 with ByteTrack, and took it to a real Copenhagen bridge. [TrafficPulse](https://github.com/alexandermittet/TrafficPulse), built with Marcus Rasmussen.
-
-### `-0.06`
-The bad one. R² for the variance parameter in [a Gaussian tree model of gene evolution](https://github.com/alexandermittet/ModComp), written from scratch in a group of four. Slightly worse than guessing the mean. The other two parameters landed above 0.99.
-
-### `3`
-Products I built and keep running: [Catscribe](https://catscribe.admitted.dk) turns audio into text and deletes the audio right after, [Catlog](https://catlog.admitted.dk) takes meeting notes live, and [SpecSeek](https://specseek.admitted.dk) searches datacenter hardware by meaning.
-
----
-
-**Now:** finishing an MSc in Computer Science (Machine Learning & Data Science) at the University of Copenhagen, done February 2027. Teaching assistant there since 2023. Based in Copenhagen.
-
-**Looking for:** machine learning work that does some good, preferably in health, climate or nature.
-
-**Daily tools:** Python, PyTorch, scikit-learn, XGBoost, FastAPI, Docker, Next.js.
+I'm finishing my MSc in Computer Science (Machine Learning & Data Science) at the University of Copenhagen, done February 2027. I like machine learning where labels are few, expensive or uncertain, and I care about evaluation: the honest number, not the pretty one. Mostly in health. I can use the new AI tools, but I learned to program the old way.
 
 [admitted.dk](https://admitted.dk) · [LinkedIn](https://linkedin.com/in/alexandermittet)
+
+## What I'm doing now
+
+- **MSc, University of Copenhagen.** Thesis submitted; graduating 1 February 2027.
+- **Teaching Assistant, DIKU, University of Copenhagen** (since 2023). Ten courses so far, from first-week programming to machine learning, plus a LERU summer school on AI for PhD students.
+- **Lay judge, Danish courts** (since 2024).
+
+## University projects
+
+| Project | What it is |
+| --- | --- |
+| [MSc thesis](https://github.com/alexandermittet/msc-thesis) | Fairness in depression detection. Controlled simulations with known bias, validated on Danish registry data. AUROC missed the injected bias; only intersectional calibration and representation metrics caught it. |
+| [bachelors-thesis](https://github.com/alexandermittet/bachelors-thesis) | Masked Autoencoder pre-training of Vision Transformers on 370,000 unlabelled endoscopy frames, to grade ulcerative colitis. Later I found patient leakage in my own split, documented and fixed it. |
+| [TrafficPulse](https://github.com/alexandermittet/TrafficPulse) | Counts cars, bikes and pedestrians in traffic video with YOLOv8 and ByteTrack, with a cost model for the City of Copenhagen. With Marcus Rasmussen. |
+| [Data_Analytics_for_Health_UniPi](https://github.com/alexandermittet/Data_Analytics_for_Health_UniPi) | Exchange in Pisa: data science on anonymised hospital data. |
+| [ModComp](https://github.com/alexandermittet/ModComp) | A Gaussian tree model of gene evolution, written from scratch in a group of four. |
+| [Battlecards-with-microservices](https://github.com/alexandermittet/Battlecards-with-microservices) | A card game split into microservices: Flask, PostgreSQL, Nginx and Docker Compose, with JWT auth and load tests. |
+
+## Things I've built
+
+| Project | What it is |
+| --- | --- |
+| [Catscribe](https://catscribe.admitted.dk) ([code](https://github.com/alexandermittet/catscribe)) | Transcribes audio in about 100 languages and deletes the audio right after. FastAPI, Whisper, Stripe, Next.js. |
+| [Catlog](https://catlog.admitted.dk) | Live meeting transcription with an AI summary. |
+| [SpecSeek](https://specseek.admitted.dk) ([code](https://github.com/alexandermittet/specseek)) | Searches datacenter hardware by meaning: BGE embeddings, BM25 and a cross-encoder reranker. |
+| [gymlog](https://github.com/alexandermittet/gymlog) | A phone app for logging sets, self-hosted on my home server. |
+| Homelab | A Raspberry Pi 4 home server: Jellyfin, systemd services, Tailscale, weekly backups. |
+
+## Tools I use most
+
+Python, PyTorch, scikit-learn, XGBoost, pandas, FastAPI, Docker, Next.js, Slurm and Git. Agentic tools every day.
+
+## Away from the screen
+
+Building and flying FPV drones (I hold a drone licence), electronic music with the Copenhagen collective Elevate, and youth development projects in Ukraine, Argentina and Georgia.
