@@ -38,4 +38,7 @@ Python, PyTorch, scikit-learn, XGBoost, pandas, FastAPI, Docker, Next.js, Slurm 
 
 ## Away from the screen
 
-Building and flying FPV drones (I hold a drone licence), electronic music with the Copenhagen collective Elevate, and youth development projects in Ukraine, Argentina and Georgia.
+- EDM artist and DJ with the Copenhagen collective Elevate.
+- Volunteer with Red Barnet Ungdom (Save the Children Youth Denmark), helping 13 to 17 year olds from Middle Eastern refugee families settle into life in Denmark.
+- Youth development projects in Ukraine, Argentina and Georgia.
+- Building and flying FPV drones (I hold a drone licence).
