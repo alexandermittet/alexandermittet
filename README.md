@@ -1,33 +1,34 @@
-# Alexander Mittet
+# Alexander Mittet, in seven numbers
 
-I can use the new AI tools, but I learned to program the old way: PyTorch models trained and debugged by hand, evaluation I can defend, and systems that actually run. I use AI coding assistants every day and know where they fail.
+I can use the new AI tools, but I learned to program the old way. So here is my work as numbers I can explain, including the bad one.
 
-## Where I am
+### `0.6 to 0.7`
+How well doctors agree (Cohen's kappa) when they grade ulcerative colitis from endoscopy images. If the experts disagree, the labels are noisy. That problem became my [bachelor's thesis](https://github.com/alexandermittet/bachelors-thesis).
 
-MSc student, Computer Science (Machine Learning & Data Science), University of Copenhagen. Graduating February 2027. Teaching assistant at the Department of Computer Science since November 2023. Based in Copenhagen.
+### `370,000`
+Endoscopy frames without a single label. I pre-trained Vision Transformers on them as Masked Autoencoders, so that the scarce labelled images only had to do the last part of the job.
 
-## What I care about
+### `+12`
+F1 points gained on average over the supervised baseline of 54. The best run gained 16. Fine-tuned large ImageNet models still did better, and the README says so.
 
-Machine learning when labels are few, expensive or uncertain, and AI for health care and medtech. Two projects show it best:
+### `15%`
+Share of socioeconomic labels I corrupted on purpose in my MSc thesis on fairness in depression detection. AUROC did not notice. Only calibration and representation metrics did, and only when gender and socioeconomic status were read together. The lesson: a good overall score can hide who the model fails.
 
-1. **Bachelor's thesis.** Doctors only moderately agree when grading ulcerative colitis in endoscopy images, and labelling costs doctor time. I pre-trained Vision Transformers as Masked Autoencoders on 370,000 unlabelled frames and fine-tuned them for classification. Repo: [bachelors-thesis](https://github.com/alexandermittet/bachelors-thesis).
-2. **MSc thesis.** *Fairness-Aware Machine Learning for MDD Detection in Underdiagnosed Groups.* In real data you cannot tell whether a gap between groups is model bias or a real difference, so the study injects known bias into simulated data and validates on Danish register data.
+### `11 fps`
+Speed of our first traffic counter, with flickering IDs. We threw the tracker out, moved to YOLOv8 with ByteTrack, and took it to a real Copenhagen bridge. [TrafficPulse](https://github.com/alexandermittet/TrafficPulse), built with Marcus Rasmussen.
 
-## More repos
+### `-0.06`
+The bad one. R² for the variance parameter in [a Gaussian tree model of gene evolution](https://github.com/alexandermittet/ModComp), written from scratch in a group of four. Slightly worse than guessing the mean. The other two parameters landed above 0.99.
 
-| Repo | One line |
-|---|---|
-| [TrafficPulse](https://github.com/alexandermittet/TrafficPulse) | Counts cars, bikes and pedestrians from traffic cameras with YOLOv8 and ByteTrack. Copenhagen, pilot-tested at Lighthouse and the Digital Tech Summit. |
-| [Data_Analytics_for_Health_UniPi](https://github.com/alexandermittet/Data_Analytics_for_Health_UniPi) | Clustering and classification of 4,864 hospitalised cardiac patients, tabular data and ECG. University of Pisa. |
-| [Battlecards-with-microservices](https://github.com/alexandermittet/Battlecards-with-microservices) | Card game as five Flask microservices with JWT auth, HTTPS gateway, tests and CI. Team project, Pisa. |
-| [admitted-dk](https://github.com/alexandermittet/admitted-dk) | My portfolio site with interactive ML explainers. |
+### `3`
+Products I built and keep running: [Catscribe](https://catscribe.admitted.dk) turns audio into text and deletes the audio right after, [Catlog](https://catlog.admitted.dk) takes meeting notes live, and [SpecSeek](https://specseek.admitted.dk) searches datacenter hardware by meaning.
 
-## Running in production
+---
 
-Products I build and operate myself: [Catscribe](https://catscribe.admitted.dk) (audio transcription), [Catlog](https://catlog.admitted.dk) (live meeting notes), [SpecSeek](https://specseek.admitted.dk) (semantic search over spec-heavy catalogs).
+**Now:** finishing an MSc in Computer Science (Machine Learning & Data Science) at the University of Copenhagen, done February 2027. Teaching assistant there since 2023. Based in Copenhagen.
 
-## Stack
+**Looking for:** machine learning work that does some good, preferably in health, climate or nature.
 
-Python, PyTorch, scikit-learn, XGBoost, pandas, SQL (basic), Git, Docker, Kubernetes, FastAPI, React, Next.js.
+**Daily tools:** Python, PyTorch, scikit-learn, XGBoost, FastAPI, Docker, Next.js.
 
-[LinkedIn](https://linkedin.com/in/alexandermittet) | [admitted.dk](https://admitted.dk)
+[admitted.dk](https://admitted.dk) · [LinkedIn](https://linkedin.com/in/alexandermittet)
