@@ -1,6 +1,7 @@
 # Hi, I'm Alexander
 
-I'm finishing my MSc in Computer Science (Machine Learning & Data Science) at the University of Copenhagen, done February 2027. I like machine learning where labels are few, expensive or uncertain, and I care about evaluation: the honest number, not the pretty one. Mostly in health. I can use the new AI tools, but I learned to program the old way.
+I can use the new AI tools, but I learned to program the old way.
+I'm finishing my MSc in Computer Science (Machine Learning & Data Science) at the University of Copenhagen, done February 2027. I like machine learning where labels are few, expensive or uncertain, and I care about evaluation: the honest number, not the pretty one. Mostly in health. 
 
 [admitted.dk](https://admitted.dk) · [LinkedIn](https://linkedin.com/in/alexandermittet)
 
